@@ -1,0 +1,20 @@
+#### [MulticutInTrees](home 'home')
+### [MulticutInTrees.Utilities](cGBQAArElxQIFl2voZzO0A 'MulticutInTrees.Utilities').[MaximumMultiCommodityFlowInTrees](ke3SBDf0C_jydQc4kaHv6A 'MulticutInTrees.Utilities.MaximumMultiCommodityFlowInTrees')
+## MaximumMultiCommodityFlowInTrees.UpwardPass(CountedList&lt;RootedTreeNode&gt;, CountedList&lt;Commodity&lt;RootedTreeNode&gt;&gt;, PerformanceMeasurements) Method
+Upward pass of the algorithm. Determines all strictly advantageous commodities.  
+```csharp
+private static void UpwardPass(MulticutInTrees.CountedDatastructures.CountedList<MulticutInTrees.Graphs.RootedTreeNode> internalNodesSortedOnDepth, MulticutInTrees.CountedDatastructures.CountedList<MulticutInTrees.Utilities.MaximumMultiCommodityFlowInTrees.Commodity<MulticutInTrees.Graphs.RootedTreeNode>> commodities, MulticutInTrees.MulticutProblem.PerformanceMeasurements measurements);
+```
+#### Parameters
+<a name='MulticutInTrees_Utilities_MaximumMultiCommodityFlowInTrees_UpwardPass(MulticutInTrees_CountedDatastructures_CountedList_MulticutInTrees_Graphs_RootedTreeNode__MulticutInTrees_CountedDatastructures_CountedList_MulticutInTrees_Utilities_MaximumMultiCommodityFlowInTrees_Commodity_MulticutInTrees_Graphs_RootedTreeNode___MulticutInTrees_MulticutProblem_PerformanceMeasurements)_internalNodesSortedOnDepth'></a>
+`internalNodesSortedOnDepth` [MulticutInTrees.CountedDatastructures.CountedList&lt;](dZ4rfi6LIrWN8oMtdGD_NA 'MulticutInTrees.CountedDatastructures.CountedList&lt;T&gt;')[RootedTreeNode](NH7JN7Qsjzt7kSOKjDaR+A 'MulticutInTrees.Graphs.RootedTreeNode')[&gt;](dZ4rfi6LIrWN8oMtdGD_NA 'MulticutInTrees.CountedDatastructures.CountedList&lt;T&gt;')  
+The [System.Collections.Generic.List&lt;&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1') of [RootedTreeNode](NH7JN7Qsjzt7kSOKjDaR+A 'MulticutInTrees.Graphs.RootedTreeNode')s that are internal nodes in the tree and sorted on non-increasing depth.
+  
+<a name='MulticutInTrees_Utilities_MaximumMultiCommodityFlowInTrees_UpwardPass(MulticutInTrees_CountedDatastructures_CountedList_MulticutInTrees_Graphs_RootedTreeNode__MulticutInTrees_CountedDatastructures_CountedList_MulticutInTrees_Utilities_MaximumMultiCommodityFlowInTrees_Commodity_MulticutInTrees_Graphs_RootedTreeNode___MulticutInTrees_MulticutProblem_PerformanceMeasurements)_commodities'></a>
+`commodities` [MulticutInTrees.CountedDatastructures.CountedList&lt;](dZ4rfi6LIrWN8oMtdGD_NA 'MulticutInTrees.CountedDatastructures.CountedList&lt;T&gt;')[MulticutInTrees.Utilities.MaximumMultiCommodityFlowInTrees.Commodity&lt;](jexw8+GaFUmrvhqNkTvF4g 'MulticutInTrees.Utilities.MaximumMultiCommodityFlowInTrees.Commodity&lt;TNode&gt;')[RootedTreeNode](NH7JN7Qsjzt7kSOKjDaR+A 'MulticutInTrees.Graphs.RootedTreeNode')[&gt;](jexw8+GaFUmrvhqNkTvF4g 'MulticutInTrees.Utilities.MaximumMultiCommodityFlowInTrees.Commodity&lt;TNode&gt;')[&gt;](dZ4rfi6LIrWN8oMtdGD_NA 'MulticutInTrees.CountedDatastructures.CountedList&lt;T&gt;')  
+The [System.Collections.Generic.List&lt;&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1') of [Commodity&lt;TNode&gt;](jexw8+GaFUmrvhqNkTvF4g 'MulticutInTrees.Utilities.MaximumMultiCommodityFlowInTrees.Commodity&lt;TNode&gt;')s in the problem instance.
+  
+<a name='MulticutInTrees_Utilities_MaximumMultiCommodityFlowInTrees_UpwardPass(MulticutInTrees_CountedDatastructures_CountedList_MulticutInTrees_Graphs_RootedTreeNode__MulticutInTrees_CountedDatastructures_CountedList_MulticutInTrees_Utilities_MaximumMultiCommodityFlowInTrees_Commodity_MulticutInTrees_Graphs_RootedTreeNode___MulticutInTrees_MulticutProblem_PerformanceMeasurements)_measurements'></a>
+`measurements` [PerformanceMeasurements](fxYJXJDMlOkFyKDVpX0AzQ 'MulticutInTrees.MulticutProblem.PerformanceMeasurements')  
+The [PerformanceMeasurements](fxYJXJDMlOkFyKDVpX0AzQ 'MulticutInTrees.MulticutProblem.PerformanceMeasurements') that measures the performance of this algorithm.
+  

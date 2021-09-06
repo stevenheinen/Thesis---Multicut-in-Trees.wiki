@@ -1,0 +1,22 @@
+#### [MulticutInTrees](home 'home')
+### [MulticutInTrees.CountedDatastructures](gSB9GnyCdFIYk5CFl_eQsw 'MulticutInTrees.CountedDatastructures').[CountedCollection&lt;T&gt;](gzP2EbQ6ZXrDL0Z1Ywa7xw 'MulticutInTrees.CountedDatastructures.CountedCollection&lt;T&gt;')
+## CountedCollection&lt;T&gt;.FirstOrDefault(Func&lt;T,bool&gt;, Counter) Method
+Returns the first element in this [CountedCollection&lt;T&gt;](gzP2EbQ6ZXrDL0Z1Ywa7xw 'MulticutInTrees.CountedDatastructures.CountedCollection&lt;T&gt;') that fits [predicate](IcczX2tTdCtlLYge6yPTYQ#MulticutInTrees_CountedDatastructures_CountedCollection_T__FirstOrDefault(System_Func_T_bool__MulticutInTrees_CountedDatastructures_Counter)_predicate 'MulticutInTrees.CountedDatastructures.CountedCollection&lt;T&gt;.FirstOrDefault(System.Func&lt;T,bool&gt;, MulticutInTrees.CountedDatastructures.Counter).predicate'), or [default](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/default 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/default') if no such element exists.  
+```csharp
+public T FirstOrDefault(System.Func<T,bool> predicate, MulticutInTrees.CountedDatastructures.Counter counter);
+```
+#### Parameters
+<a name='MulticutInTrees_CountedDatastructures_CountedCollection_T__FirstOrDefault(System_Func_T_bool__MulticutInTrees_CountedDatastructures_Counter)_predicate'></a>
+`predicate` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[T](gzP2EbQ6ZXrDL0Z1Ywa7xw#MulticutInTrees_CountedDatastructures_CountedCollection_T__T 'MulticutInTrees.CountedDatastructures.CountedCollection&lt;T&gt;.T')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')  
+The condition that determines which element we return.
+  
+<a name='MulticutInTrees_CountedDatastructures_CountedCollection_T__FirstOrDefault(System_Func_T_bool__MulticutInTrees_CountedDatastructures_Counter)_counter'></a>
+`counter` [Counter](n2c5nlE9Q7DJREsHeRcjYw 'MulticutInTrees.CountedDatastructures.Counter')  
+The [Counter](n2c5nlE9Q7DJREsHeRcjYw 'MulticutInTrees.CountedDatastructures.Counter') that should be used for this operation.
+  
+#### Returns
+[T](gzP2EbQ6ZXrDL0Z1Ywa7xw#MulticutInTrees_CountedDatastructures_CountedCollection_T__T 'MulticutInTrees.CountedDatastructures.CountedCollection&lt;T&gt;.T')  
+The [T](gzP2EbQ6ZXrDL0Z1Ywa7xw#MulticutInTrees_CountedDatastructures_CountedCollection_T__T 'MulticutInTrees.CountedDatastructures.CountedCollection&lt;T&gt;.T') that is the first element in this [CountedCollection&lt;T&gt;](gzP2EbQ6ZXrDL0Z1Ywa7xw 'MulticutInTrees.CountedDatastructures.CountedCollection&lt;T&gt;') that passes [predicate](IcczX2tTdCtlLYge6yPTYQ#MulticutInTrees_CountedDatastructures_CountedCollection_T__FirstOrDefault(System_Func_T_bool__MulticutInTrees_CountedDatastructures_Counter)_predicate 'MulticutInTrees.CountedDatastructures.CountedCollection&lt;T&gt;.FirstOrDefault(System.Func&lt;T,bool&gt;, MulticutInTrees.CountedDatastructures.Counter).predicate'), or [default](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/default 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/default') if no such element exists.
+#### Exceptions
+[System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException')  
+Thrown when [predicate](IcczX2tTdCtlLYge6yPTYQ#MulticutInTrees_CountedDatastructures_CountedCollection_T__FirstOrDefault(System_Func_T_bool__MulticutInTrees_CountedDatastructures_Counter)_predicate 'MulticutInTrees.CountedDatastructures.CountedCollection&lt;T&gt;.FirstOrDefault(System.Func&lt;T,bool&gt;, MulticutInTrees.CountedDatastructures.Counter).predicate') or [counter](IcczX2tTdCtlLYge6yPTYQ#MulticutInTrees_CountedDatastructures_CountedCollection_T__FirstOrDefault(System_Func_T_bool__MulticutInTrees_CountedDatastructures_Counter)_counter 'MulticutInTrees.CountedDatastructures.CountedCollection&lt;T&gt;.FirstOrDefault(System.Func&lt;T,bool&gt;, MulticutInTrees.CountedDatastructures.Counter).counter') is [null](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/null 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/null').

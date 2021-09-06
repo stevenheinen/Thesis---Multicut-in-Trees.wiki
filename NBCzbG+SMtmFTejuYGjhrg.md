@@ -1,0 +1,24 @@
+#### [MulticutInTrees](home 'home')
+### [MulticutInTrees.InstanceGeneration](hpS9OnlNpdmb73UEme4oKQ 'MulticutInTrees.InstanceGeneration').[LengthDistributionDemandPairs](bNWSdhQf_0+VEMNCwig40g 'MulticutInTrees.InstanceGeneration.LengthDistributionDemandPairs')
+## LengthDistributionDemandPairs.GetValueFromCumulativeChanceDistributionDictionary&lt;T&gt;(double, Dictionary&lt;double,T&gt;) Method
+Grab the correct value from a [System.Collections.Generic.Dictionary&lt;&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2') with cumulative chance distribution.  
+```csharp
+private static T GetValueFromCumulativeChanceDistributionDictionary<T>(double randomValue, System.Collections.Generic.Dictionary<double,T> cumulativeChanceDistribution);
+```
+#### Type parameters
+<a name='MulticutInTrees_InstanceGeneration_LengthDistributionDemandPairs_GetValueFromCumulativeChanceDistributionDictionary_T_(double_System_Collections_Generic_Dictionary_double_T_)_T'></a>
+`T`  
+The type of values in the [System.Collections.Generic.Dictionary&lt;&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2').
+  
+#### Parameters
+<a name='MulticutInTrees_InstanceGeneration_LengthDistributionDemandPairs_GetValueFromCumulativeChanceDistributionDictionary_T_(double_System_Collections_Generic_Dictionary_double_T_)_randomValue'></a>
+`randomValue` [System.Double](https://docs.microsoft.com/en-us/dotnet/api/System.Double 'System.Double')  
+The value produced by the [System.Random](https://docs.microsoft.com/en-us/dotnet/api/System.Random 'System.Random') to be used to determine the [T](NBCzbG+SMtmFTejuYGjhrg#MulticutInTrees_InstanceGeneration_LengthDistributionDemandPairs_GetValueFromCumulativeChanceDistributionDictionary_T_(double_System_Collections_Generic_Dictionary_double_T_)_T 'MulticutInTrees.InstanceGeneration.LengthDistributionDemandPairs.GetValueFromCumulativeChanceDistributionDictionary&lt;T&gt;(double, System.Collections.Generic.Dictionary&lt;double,T&gt;).T') to be chosen.
+  
+<a name='MulticutInTrees_InstanceGeneration_LengthDistributionDemandPairs_GetValueFromCumulativeChanceDistributionDictionary_T_(double_System_Collections_Generic_Dictionary_double_T_)_cumulativeChanceDistribution'></a>
+`cumulativeChanceDistribution` [System.Collections.Generic.Dictionary&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')[System.Double](https://docs.microsoft.com/en-us/dotnet/api/System.Double 'System.Double')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')[T](NBCzbG+SMtmFTejuYGjhrg#MulticutInTrees_InstanceGeneration_LengthDistributionDemandPairs_GetValueFromCumulativeChanceDistributionDictionary_T_(double_System_Collections_Generic_Dictionary_double_T_)_T 'MulticutInTrees.InstanceGeneration.LengthDistributionDemandPairs.GetValueFromCumulativeChanceDistributionDictionary&lt;T&gt;(double, System.Collections.Generic.Dictionary&lt;double,T&gt;).T')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')  
+[System.Collections.Generic.Dictionary&lt;&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2') with cumulative chance distribution in its keys. The key for each value is the first number LARGER than the chance to choose its corresponding value.
+  
+#### Returns
+[T](NBCzbG+SMtmFTejuYGjhrg#MulticutInTrees_InstanceGeneration_LengthDistributionDemandPairs_GetValueFromCumulativeChanceDistributionDictionary_T_(double_System_Collections_Generic_Dictionary_double_T_)_T 'MulticutInTrees.InstanceGeneration.LengthDistributionDemandPairs.GetValueFromCumulativeChanceDistributionDictionary&lt;T&gt;(double, System.Collections.Generic.Dictionary&lt;double,T&gt;).T')  
+The [T](NBCzbG+SMtmFTejuYGjhrg#MulticutInTrees_InstanceGeneration_LengthDistributionDemandPairs_GetValueFromCumulativeChanceDistributionDictionary_T_(double_System_Collections_Generic_Dictionary_double_T_)_T 'MulticutInTrees.InstanceGeneration.LengthDistributionDemandPairs.GetValueFromCumulativeChanceDistributionDictionary&lt;T&gt;(double, System.Collections.Generic.Dictionary&lt;double,T&gt;).T') chosen according to [randomValue](NBCzbG+SMtmFTejuYGjhrg#MulticutInTrees_InstanceGeneration_LengthDistributionDemandPairs_GetValueFromCumulativeChanceDistributionDictionary_T_(double_System_Collections_Generic_Dictionary_double_T_)_randomValue 'MulticutInTrees.InstanceGeneration.LengthDistributionDemandPairs.GetValueFromCumulativeChanceDistributionDictionary&lt;T&gt;(double, System.Collections.Generic.Dictionary&lt;double,T&gt;).randomValue').

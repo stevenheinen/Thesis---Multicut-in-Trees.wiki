@@ -1,0 +1,27 @@
+#### [MulticutInTrees](home 'home')
+### [MulticutInTrees.Algorithms](W+3+AQO40Ib5vrxCFs2r9g 'MulticutInTrees.Algorithms').[Algorithm](oaK6S+D2xseyhEJgt8jPJQ 'MulticutInTrees.Algorithms.Algorithm')
+## Algorithm.UpdateDemandPairsStartingAtContractedEdge(Edge&lt;Node&gt;, Node, Node, PerformanceMeasurements) Method
+Update all [DemandPair](JZB0x1jgCXTgRYcCG1A7Pg 'MulticutInTrees.MulticutProblem.DemandPair')s that start at an edge that will be contracted.  
+```csharp
+private void UpdateDemandPairsStartingAtContractedEdge(MulticutInTrees.Graphs.Edge<MulticutInTrees.Graphs.Node> edge, MulticutInTrees.Graphs.Node child, MulticutInTrees.Graphs.Node newNode, MulticutInTrees.MulticutProblem.PerformanceMeasurements measurements);
+```
+#### Parameters
+<a name='MulticutInTrees_Algorithms_Algorithm_UpdateDemandPairsStartingAtContractedEdge(MulticutInTrees_Graphs_Edge_MulticutInTrees_Graphs_Node__MulticutInTrees_Graphs_Node_MulticutInTrees_Graphs_Node_MulticutInTrees_MulticutProblem_PerformanceMeasurements)_edge'></a>
+`edge` [MulticutInTrees.Graphs.Edge&lt;](GJQ6kaf4mqip7T8Sc1_LGw 'MulticutInTrees.Graphs.Edge&lt;TNode&gt;')[Node](MN2v21y8Yxi+9obUcZEixg 'MulticutInTrees.Graphs.Node')[&gt;](GJQ6kaf4mqip7T8Sc1_LGw 'MulticutInTrees.Graphs.Edge&lt;TNode&gt;')  
+The [Edge&lt;TNode&gt;](GJQ6kaf4mqip7T8Sc1_LGw 'MulticutInTrees.Graphs.Edge&lt;TNode&gt;') that is being contracted.
+  
+<a name='MulticutInTrees_Algorithms_Algorithm_UpdateDemandPairsStartingAtContractedEdge(MulticutInTrees_Graphs_Edge_MulticutInTrees_Graphs_Node__MulticutInTrees_Graphs_Node_MulticutInTrees_Graphs_Node_MulticutInTrees_MulticutProblem_PerformanceMeasurements)_child'></a>
+`child` [Node](MN2v21y8Yxi+9obUcZEixg 'MulticutInTrees.Graphs.Node')  
+The [Node](MN2v21y8Yxi+9obUcZEixg 'MulticutInTrees.Graphs.Node') that will be removed by the contraction.
+  
+<a name='MulticutInTrees_Algorithms_Algorithm_UpdateDemandPairsStartingAtContractedEdge(MulticutInTrees_Graphs_Edge_MulticutInTrees_Graphs_Node__MulticutInTrees_Graphs_Node_MulticutInTrees_Graphs_Node_MulticutInTrees_MulticutProblem_PerformanceMeasurements)_newNode'></a>
+`newNode` [Node](MN2v21y8Yxi+9obUcZEixg 'MulticutInTrees.Graphs.Node')  
+The [Node](MN2v21y8Yxi+9obUcZEixg 'MulticutInTrees.Graphs.Node') that is the result of the contraction.
+  
+<a name='MulticutInTrees_Algorithms_Algorithm_UpdateDemandPairsStartingAtContractedEdge(MulticutInTrees_Graphs_Edge_MulticutInTrees_Graphs_Node__MulticutInTrees_Graphs_Node_MulticutInTrees_Graphs_Node_MulticutInTrees_MulticutProblem_PerformanceMeasurements)_measurements'></a>
+`measurements` [PerformanceMeasurements](fxYJXJDMlOkFyKDVpX0AzQ 'MulticutInTrees.MulticutProblem.PerformanceMeasurements')  
+The [PerformanceMeasurements](fxYJXJDMlOkFyKDVpX0AzQ 'MulticutInTrees.MulticutProblem.PerformanceMeasurements') to be used during this modification.
+  
+#### Exceptions
+[System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException')  
+Thrown when [edge](aSdBOtXy2aQbaoYQbduoyQ#MulticutInTrees_Algorithms_Algorithm_UpdateDemandPairsStartingAtContractedEdge(MulticutInTrees_Graphs_Edge_MulticutInTrees_Graphs_Node__MulticutInTrees_Graphs_Node_MulticutInTrees_Graphs_Node_MulticutInTrees_MulticutProblem_PerformanceMeasurements)_edge 'MulticutInTrees.Algorithms.Algorithm.UpdateDemandPairsStartingAtContractedEdge(MulticutInTrees.Graphs.Edge&lt;MulticutInTrees.Graphs.Node&gt;, MulticutInTrees.Graphs.Node, MulticutInTrees.Graphs.Node, MulticutInTrees.MulticutProblem.PerformanceMeasurements).edge'), [child](aSdBOtXy2aQbaoYQbduoyQ#MulticutInTrees_Algorithms_Algorithm_UpdateDemandPairsStartingAtContractedEdge(MulticutInTrees_Graphs_Edge_MulticutInTrees_Graphs_Node__MulticutInTrees_Graphs_Node_MulticutInTrees_Graphs_Node_MulticutInTrees_MulticutProblem_PerformanceMeasurements)_child 'MulticutInTrees.Algorithms.Algorithm.UpdateDemandPairsStartingAtContractedEdge(MulticutInTrees.Graphs.Edge&lt;MulticutInTrees.Graphs.Node&gt;, MulticutInTrees.Graphs.Node, MulticutInTrees.Graphs.Node, MulticutInTrees.MulticutProblem.PerformanceMeasurements).child'), [newNode](aSdBOtXy2aQbaoYQbduoyQ#MulticutInTrees_Algorithms_Algorithm_UpdateDemandPairsStartingAtContractedEdge(MulticutInTrees_Graphs_Edge_MulticutInTrees_Graphs_Node__MulticutInTrees_Graphs_Node_MulticutInTrees_Graphs_Node_MulticutInTrees_MulticutProblem_PerformanceMeasurements)_newNode 'MulticutInTrees.Algorithms.Algorithm.UpdateDemandPairsStartingAtContractedEdge(MulticutInTrees.Graphs.Edge&lt;MulticutInTrees.Graphs.Node&gt;, MulticutInTrees.Graphs.Node, MulticutInTrees.Graphs.Node, MulticutInTrees.MulticutProblem.PerformanceMeasurements).newNode') or [measurements](aSdBOtXy2aQbaoYQbduoyQ#MulticutInTrees_Algorithms_Algorithm_UpdateDemandPairsStartingAtContractedEdge(MulticutInTrees_Graphs_Edge_MulticutInTrees_Graphs_Node__MulticutInTrees_Graphs_Node_MulticutInTrees_Graphs_Node_MulticutInTrees_MulticutProblem_PerformanceMeasurements)_measurements 'MulticutInTrees.Algorithms.Algorithm.UpdateDemandPairsStartingAtContractedEdge(MulticutInTrees.Graphs.Edge&lt;MulticutInTrees.Graphs.Node&gt;, MulticutInTrees.Graphs.Node, MulticutInTrees.Graphs.Node, MulticutInTrees.MulticutProblem.PerformanceMeasurements).measurements') is [null](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/null 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/null').

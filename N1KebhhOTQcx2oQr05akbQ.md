@@ -1,0 +1,27 @@
+#### [MulticutInTrees](home 'home')
+### [MulticutInTrees.Graphs](qImwILKRwOQkRIoSP2FQhQ 'MulticutInTrees.Graphs').[AbstractGraph&lt;TEdge,TNode&gt;](o984yKl1hQoRQb6hQHQXmA 'MulticutInTrees.Graphs.AbstractGraph&lt;TEdge,TNode&gt;')
+## AbstractGraph&lt;TEdge,TNode&gt;.ChangeEndpointOfEdge(TEdge, TNode, TNode, Counter) Method
+Change the endpoint of [edge](N1KebhhOTQcx2oQr05akbQ#MulticutInTrees_Graphs_AbstractGraph_TEdge_TNode__ChangeEndpointOfEdge(TEdge_TNode_TNode_MulticutInTrees_CountedDatastructures_Counter)_edge 'MulticutInTrees.Graphs.AbstractGraph&lt;TEdge,TNode&gt;.ChangeEndpointOfEdge(TEdge, TNode, TNode, MulticutInTrees.CountedDatastructures.Counter).edge') from [oldEndpoint](N1KebhhOTQcx2oQr05akbQ#MulticutInTrees_Graphs_AbstractGraph_TEdge_TNode__ChangeEndpointOfEdge(TEdge_TNode_TNode_MulticutInTrees_CountedDatastructures_Counter)_oldEndpoint 'MulticutInTrees.Graphs.AbstractGraph&lt;TEdge,TNode&gt;.ChangeEndpointOfEdge(TEdge, TNode, TNode, MulticutInTrees.CountedDatastructures.Counter).oldEndpoint') to [newEndpoint](N1KebhhOTQcx2oQr05akbQ#MulticutInTrees_Graphs_AbstractGraph_TEdge_TNode__ChangeEndpointOfEdge(TEdge_TNode_TNode_MulticutInTrees_CountedDatastructures_Counter)_newEndpoint 'MulticutInTrees.Graphs.AbstractGraph&lt;TEdge,TNode&gt;.ChangeEndpointOfEdge(TEdge, TNode, TNode, MulticutInTrees.CountedDatastructures.Counter).newEndpoint').  
+```csharp
+public void ChangeEndpointOfEdge(TEdge edge, TNode oldEndpoint, TNode newEndpoint, MulticutInTrees.CountedDatastructures.Counter counter);
+```
+#### Parameters
+<a name='MulticutInTrees_Graphs_AbstractGraph_TEdge_TNode__ChangeEndpointOfEdge(TEdge_TNode_TNode_MulticutInTrees_CountedDatastructures_Counter)_edge'></a>
+`edge` [TEdge](o984yKl1hQoRQb6hQHQXmA#MulticutInTrees_Graphs_AbstractGraph_TEdge_TNode__TEdge 'MulticutInTrees.Graphs.AbstractGraph&lt;TEdge,TNode&gt;.TEdge')  
+The [TEdge](o984yKl1hQoRQb6hQHQXmA#MulticutInTrees_Graphs_AbstractGraph_TEdge_TNode__TEdge 'MulticutInTrees.Graphs.AbstractGraph&lt;TEdge,TNode&gt;.TEdge') for which we want to change its endpoint.
+  
+<a name='MulticutInTrees_Graphs_AbstractGraph_TEdge_TNode__ChangeEndpointOfEdge(TEdge_TNode_TNode_MulticutInTrees_CountedDatastructures_Counter)_oldEndpoint'></a>
+`oldEndpoint` [TNode](o984yKl1hQoRQb6hQHQXmA#MulticutInTrees_Graphs_AbstractGraph_TEdge_TNode__TNode 'MulticutInTrees.Graphs.AbstractGraph&lt;TEdge,TNode&gt;.TNode')  
+The old endpoint of [edge](N1KebhhOTQcx2oQr05akbQ#MulticutInTrees_Graphs_AbstractGraph_TEdge_TNode__ChangeEndpointOfEdge(TEdge_TNode_TNode_MulticutInTrees_CountedDatastructures_Counter)_edge 'MulticutInTrees.Graphs.AbstractGraph&lt;TEdge,TNode&gt;.ChangeEndpointOfEdge(TEdge, TNode, TNode, MulticutInTrees.CountedDatastructures.Counter).edge').
+  
+<a name='MulticutInTrees_Graphs_AbstractGraph_TEdge_TNode__ChangeEndpointOfEdge(TEdge_TNode_TNode_MulticutInTrees_CountedDatastructures_Counter)_newEndpoint'></a>
+`newEndpoint` [TNode](o984yKl1hQoRQb6hQHQXmA#MulticutInTrees_Graphs_AbstractGraph_TEdge_TNode__TNode 'MulticutInTrees.Graphs.AbstractGraph&lt;TEdge,TNode&gt;.TNode')  
+The new endpoint of [edge](N1KebhhOTQcx2oQr05akbQ#MulticutInTrees_Graphs_AbstractGraph_TEdge_TNode__ChangeEndpointOfEdge(TEdge_TNode_TNode_MulticutInTrees_CountedDatastructures_Counter)_edge 'MulticutInTrees.Graphs.AbstractGraph&lt;TEdge,TNode&gt;.ChangeEndpointOfEdge(TEdge, TNode, TNode, MulticutInTrees.CountedDatastructures.Counter).edge').
+  
+<a name='MulticutInTrees_Graphs_AbstractGraph_TEdge_TNode__ChangeEndpointOfEdge(TEdge_TNode_TNode_MulticutInTrees_CountedDatastructures_Counter)_counter'></a>
+`counter` [Counter](n2c5nlE9Q7DJREsHeRcjYw 'MulticutInTrees.CountedDatastructures.Counter')  
+The [Counter](n2c5nlE9Q7DJREsHeRcjYw 'MulticutInTrees.CountedDatastructures.Counter') to be used for performance measurement.
+  
+#### Exceptions
+[System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException')  
+Thrown when [edge](N1KebhhOTQcx2oQr05akbQ#MulticutInTrees_Graphs_AbstractGraph_TEdge_TNode__ChangeEndpointOfEdge(TEdge_TNode_TNode_MulticutInTrees_CountedDatastructures_Counter)_edge 'MulticutInTrees.Graphs.AbstractGraph&lt;TEdge,TNode&gt;.ChangeEndpointOfEdge(TEdge, TNode, TNode, MulticutInTrees.CountedDatastructures.Counter).edge'), [oldEndpoint](N1KebhhOTQcx2oQr05akbQ#MulticutInTrees_Graphs_AbstractGraph_TEdge_TNode__ChangeEndpointOfEdge(TEdge_TNode_TNode_MulticutInTrees_CountedDatastructures_Counter)_oldEndpoint 'MulticutInTrees.Graphs.AbstractGraph&lt;TEdge,TNode&gt;.ChangeEndpointOfEdge(TEdge, TNode, TNode, MulticutInTrees.CountedDatastructures.Counter).oldEndpoint'), [newEndpoint](N1KebhhOTQcx2oQr05akbQ#MulticutInTrees_Graphs_AbstractGraph_TEdge_TNode__ChangeEndpointOfEdge(TEdge_TNode_TNode_MulticutInTrees_CountedDatastructures_Counter)_newEndpoint 'MulticutInTrees.Graphs.AbstractGraph&lt;TEdge,TNode&gt;.ChangeEndpointOfEdge(TEdge, TNode, TNode, MulticutInTrees.CountedDatastructures.Counter).newEndpoint') or [counter](N1KebhhOTQcx2oQr05akbQ#MulticutInTrees_Graphs_AbstractGraph_TEdge_TNode__ChangeEndpointOfEdge(TEdge_TNode_TNode_MulticutInTrees_CountedDatastructures_Counter)_counter 'MulticutInTrees.Graphs.AbstractGraph&lt;TEdge,TNode&gt;.ChangeEndpointOfEdge(TEdge, TNode, TNode, MulticutInTrees.CountedDatastructures.Counter).counter') is [null](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/null 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/null').

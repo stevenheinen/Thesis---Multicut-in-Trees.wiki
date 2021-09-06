@@ -1,0 +1,19 @@
+#### [MulticutInTrees](home 'home')
+### [MulticutInTrees.CountedDatastructures](gSB9GnyCdFIYk5CFl_eQsw 'MulticutInTrees.CountedDatastructures').[CountedCollection&lt;T&gt;](gzP2EbQ6ZXrDL0Z1Ywa7xw 'MulticutInTrees.CountedDatastructures.CountedCollection&lt;T&gt;')
+## CountedCollection&lt;T&gt;.CountedCollection(IEnumerable&lt;T&gt;, Counter) Constructor
+Constructor for a [CountedCollection&lt;T&gt;](gzP2EbQ6ZXrDL0Z1Ywa7xw 'MulticutInTrees.CountedDatastructures.CountedCollection&lt;T&gt;') with all the elements in [collection](s16Du_0_9hewh3aGMdvNxg#MulticutInTrees_CountedDatastructures_CountedCollection_T__CountedCollection(System_Collections_Generic_IEnumerable_T__MulticutInTrees_CountedDatastructures_Counter)_collection 'MulticutInTrees.CountedDatastructures.CountedCollection&lt;T&gt;.CountedCollection(System.Collections.Generic.IEnumerable&lt;T&gt;, MulticutInTrees.CountedDatastructures.Counter).collection').  
+```csharp
+public CountedCollection(System.Collections.Generic.IEnumerable<T> collection, MulticutInTrees.CountedDatastructures.Counter counter);
+```
+#### Parameters
+<a name='MulticutInTrees_CountedDatastructures_CountedCollection_T__CountedCollection(System_Collections_Generic_IEnumerable_T__MulticutInTrees_CountedDatastructures_Counter)_collection'></a>
+`collection` [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[T](gzP2EbQ6ZXrDL0Z1Ywa7xw#MulticutInTrees_CountedDatastructures_CountedCollection_T__T 'MulticutInTrees.CountedDatastructures.CountedCollection&lt;T&gt;.T')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
+The [System.Collections.IEnumerable](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.IEnumerable 'System.Collections.IEnumerable') with elements that should be added to this [CountedCollection&lt;T&gt;](gzP2EbQ6ZXrDL0Z1Ywa7xw 'MulticutInTrees.CountedDatastructures.CountedCollection&lt;T&gt;').
+  
+<a name='MulticutInTrees_CountedDatastructures_CountedCollection_T__CountedCollection(System_Collections_Generic_IEnumerable_T__MulticutInTrees_CountedDatastructures_Counter)_counter'></a>
+`counter` [Counter](n2c5nlE9Q7DJREsHeRcjYw 'MulticutInTrees.CountedDatastructures.Counter')  
+The [Counter](n2c5nlE9Q7DJREsHeRcjYw 'MulticutInTrees.CountedDatastructures.Counter') that should be used to count the operations needed to add the elements of [collection](s16Du_0_9hewh3aGMdvNxg#MulticutInTrees_CountedDatastructures_CountedCollection_T__CountedCollection(System_Collections_Generic_IEnumerable_T__MulticutInTrees_CountedDatastructures_Counter)_collection 'MulticutInTrees.CountedDatastructures.CountedCollection&lt;T&gt;.CountedCollection(System.Collections.Generic.IEnumerable&lt;T&gt;, MulticutInTrees.CountedDatastructures.Counter).collection') to this new [CountedCollection&lt;T&gt;](gzP2EbQ6ZXrDL0Z1Ywa7xw 'MulticutInTrees.CountedDatastructures.CountedCollection&lt;T&gt;').
+  
+#### Exceptions
+[System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException')  
+Thrown when [collection](s16Du_0_9hewh3aGMdvNxg#MulticutInTrees_CountedDatastructures_CountedCollection_T__CountedCollection(System_Collections_Generic_IEnumerable_T__MulticutInTrees_CountedDatastructures_Counter)_collection 'MulticutInTrees.CountedDatastructures.CountedCollection&lt;T&gt;.CountedCollection(System.Collections.Generic.IEnumerable&lt;T&gt;, MulticutInTrees.CountedDatastructures.Counter).collection') is [null](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/null 'https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/null').
